@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       Icon Collections
- * Description:       Registers third-party icon libraries as icon collections using the WordPress Icons API.
+ * Description:       Registers third-party icon libraries as icon collections using the WordPress Icons API. This plugin is intended for testing the new WordPress Icons API.
  * Version:           0.1.0
  * Requires at least: 7.1
  * Requires PHP:      7.4
