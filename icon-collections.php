@@ -22,17 +22,25 @@ function icon_collections_register() {
 	}
 
 	$collections = array(
-		'font-awesome'     => array(
-			'label'       => 'Font Awesome',
-			'description' => 'Icons from a third-party icon library.',
+		'font-awesome-brands'  => array(
+			'label'       => 'Font Awesome Brands',
+			'description' => 'Brand and company logo icons from the free Font Awesome library.',
 		),
-		'material-symbols' => array(
-			'label'       => 'Material Symbols',
-			'description' => 'Icons from a third-party icon library.',
+		'font-awesome-regular' => array(
+			'label'       => 'Font Awesome Regular',
+			'description' => 'Outline-style icons from the free Font Awesome library.',
+		),
+		'font-awesome-solid'   => array(
+			'label'       => 'Font Awesome Solid',
+			'description' => 'Filled, solid-style icons from the free Font Awesome library.',
+		),
+		'material-symbols-outlined' => array(
+			'label'       => 'Material Symbols Outlined',
+			'description' => "Google's Material Symbols in the outlined style.",
 		),
 		'bootstrap-icons'  => array(
 			'label'       => 'Bootstrap Icons',
-			'description' => 'Icons from a third-party icon library.',
+			'description' => 'The official open-source SVG icon set from the Bootstrap team.',
 		),
 	);
 
@@ -53,7 +61,6 @@ function icon_collections_register() {
 
 		foreach ( $svg_files as $file_path ) {
 			$icon_slug = basename( $file_path, '.svg' );
-
 			wp_register_icon(
 				$slug . '/' . $icon_slug,
 				array(
