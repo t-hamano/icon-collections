@@ -11,9 +11,11 @@ Registers third-party icon libraries as icon collections using the WordPress Ico
 
 == Description ==
 
-This plugin bundles icons from the following projects:
+This plugin bundles a total of 9,066 icons from the following projects:
 
 === Font Awesome (Free)
+
+2,877 icons (603 Brands, 273 Regular, 2,001 Solid).
 
 Source: https://fontawesome.com/
 License: CC BY 4.0
@@ -21,11 +23,15 @@ License URL: https://creativecommons.org/licenses/by/4.0/
 
 === Material Symbols
 
+4,111 icons in the Outlined style.
+
 Source: https://fonts.google.com/icons
 License: Apache License 2.0
 License URL: https://www.apache.org/licenses/LICENSE-2.0
 
 === Bootstrap Icons
+
+2,078 icons.
 
 Source: https://icons.getbootstrap.com/
 License: MIT License
