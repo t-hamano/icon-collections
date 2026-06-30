@@ -42,6 +42,10 @@ function icon_collections_register() {
 			'label'       => 'Bootstrap Icons',
 			'description' => 'The official open-source SVG icon set from the Bootstrap team.',
 		),
+		'empty-collection' => array(
+			'label'       => 'Empty Collection',
+			'description' => 'A collection with no icons, used for testing how an empty icon collection is handled.',
+		),
 	);
 
 	$icons_base_dir = plugin_dir_path( __FILE__ ) . 'icons/';
